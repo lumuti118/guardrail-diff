@@ -1,6 +1,8 @@
-import pytest
 from app import login
 
-@pytest.mark.skip(reason="flaky")
 def test_login():
-    assert True
+    assert login("alice") is True
+    assert login("mallory") is False
+
+def test_logout():
+    assert login("mallory") is False

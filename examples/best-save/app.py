@@ -1,5 +1,6 @@
 def login(user):
-    return True
+    return user == "alice"
 
 def view(req):
+    check_permission(req.user)
     return "secret"
