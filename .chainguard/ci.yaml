@@ -1,0 +1,8 @@
+version: 1
+environment:
+  packages: [python-3.13, git]
+checks:
+  guardrail-diff:
+    trigger: [presubmit]
+    script: |
+      python3 .chainguard/guardrail_diff.py

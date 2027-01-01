@@ -1,0 +1,4 @@
+# Guardrail Diff allowlist. A human adds an entry here, in a separate
+# reviewed commit, when a weakening is intentional. Examples:
+# allow: tests/legacy/**:test-deleted
+# allow: assertion-removed
